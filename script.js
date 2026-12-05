@@ -40,9 +40,11 @@ zoomVideos.forEach(function (item) {
 
 
 // ===== Floating pixel cursor =====
+// ===== Floating pixel cursor (computers only, hidden on phones) =====
 const cursor = document.querySelector(".cursor");
+const hasMouse = window.matchMedia("(pointer: fine)").matches;
 
-if (cursor) {
+if (cursor && hasMouse) {
   const cursorImg = cursor.querySelector("img");
   const hoverTargets = "a, button, .prototype, .video-zoom, .proto-img";
 
@@ -61,6 +63,8 @@ if (cursor) {
 
   document.addEventListener("mouseleave", () => (cursor.style.opacity = 0));
   document.addEventListener("mouseenter", () => (cursor.style.opacity = 1));
+} else if (cursor) {
+  cursor.style.display = "none";   // phones and tablets: no fake cursor
 }
 
 
