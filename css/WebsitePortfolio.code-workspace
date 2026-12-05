@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "WebsitePortfolio",
+			"path": ".."
+		},
+		{
+			"name": "Portfolio restyle",
+			"path": "../../../Downloads/Portfolio restyle"
+		},
+		{
+			"name": "Project Portfolio Entry",
+			"path": "../../../Project Portfolio Entry"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "WebsitePortfolio"
+	}
+}

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paceful | Payton Doan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="paceful.css">
+</head>
+<body>
+
+  <!-- Floating pixel cursor -->
+  <div class="cursor"><img src="images/cursor-pink.png" alt=""></div>
+
+  <!-- Floating background bubbles -->
+  <div class="bubbles">
+    <span class="bubble pink b1"></span>
+    <span class="bubble teal b2"></span>
+    <span class="bubble pink b3"></span>
+    <span class="bubble teal b4"></span>
+    <span class="bubble pink b5"></span>
+    <span class="bubble teal b6"></span>
+  </div>
+
+  <!-- Back to the portfolio -->
+  <a href="index.html" class="back-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg>
+    Back
+  </a>
+
+  <!-- ===== 1. INTRO ===== -->
+  <section class="snap">
+    <h1 class="top">
+      The smarter way to study,<br>
+      <span class="highlight">the healthier way to live.</span>
+    </h1>
+
+    <div class="info-grid">
+      <div class="info-item">
+        <p class="info-label"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Team</p>
+        <p class="info-title">SWE Group 3</p>
+        <p class="info-cap">Samantha Wang, Payton Doan, Radhika Sinha, Momo Kihara</p>
+      </div>
+      <div class="info-item">
+        <p class="info-label"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg> Type</p>
+        <p class="info-title">Mobile + Smartwatch App</p>
+        <p class="info-cap">UCSD CSSA Project</p>
+      </div>
+      <div class="info-item">
+        <p class="info-label"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></svg> Focus</p>
+        <p class="info-title">Mental Wellness</p>
+        <p class="info-cap">Stress Awareness, Mindful Productivity</p>
+      </div>
+    </div>
+
+    <a href="#" class="scroll-hint" aria-label="Scroll down">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ===== 2. OVERVIEW ===== -->
+  <section class="snap">
+    <h2>Project Overview (TL;DR)</h2>
+    <p class="overview">
+      Over half to four-fifths of students experience academic stress. Many struggle to build
+      sustainable learning habits, and stress and burnout drain their motivation and productivity.
+      On top of that, existing productivity apps ignore emotional and physiological well-being.
+      Paceful is a mobile + smartwatch app that promotes sustainable productivity and mental
+      well-being through a gamified interface, bringing a study timer, journaling, gamification,
+      wellness and heart-rate (PPG) analytics together in one place.
+    </p>
+    <div class="proto-row">
+      <div class="phone"><img src="images/dashboard.jpg" alt="Paceful dashboard with a growing plant and to-do list"></div>
+      <div class="phone">
+        <video id="demo-video" autoplay muted loop playsinline>
+          <source src="videos/demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. RESEARCH ===== -->
+  <section class="snap">
+    <h2>Market Landscape</h2>
+    <p class="overview">Existing apps each cover only one piece of the picture:</p>
+
+    <div class="info-grid market">
+      <div class="info-item">
+        <p class="info-label">Forest</p>
+        <p class="info-title">Focus only</p>
+      </div>
+      <div class="info-item">
+        <p class="info-label">Calm / Headspace</p>
+        <p class="info-title">Mindfulness only</p>
+      </div>
+      <div class="info-item">
+        <p class="info-label">Notion</p>
+        <p class="info-title">Productivity only</p>
+      </div>
+      <div class="info-item">
+        <p class="info-label">Apple Health</p>
+        <p class="info-title">Physiological data only</p>
+      </div>
+    </div>
+
+    <p class="callout">
+      Paceful does it all: <span class="highlight">focus, productivity, and well-being.</span>
+    </p>
+
+    <h3 class="segment">Target Users</h3>
+    <div class="info-grid users">
+      <div class="info-item">
+        <p class="info-label">Primary users</p>
+        <p class="info-title">High school &amp; university students</p>
+        <p class="info-cap">Young adults building strong study habits</p>
+      </div>
+      <div class="info-item">
+        <p class="info-label">Secondary users</p>
+        <p class="info-title">Professionals seeking upskilling</p>
+        <p class="info-cap">Older adults keeping their minds sharp through cognitive engagement</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. BRAINSTORMING ===== -->
+  <section class="snap">
+    <h2>Brainstorming Process</h2>
+    <p class="overview">
+      We started on paper, sketching the onboarding, sapling and dashboard screens and the
+      heart-rate measurement flow, then turned those ideas into low-fidelity screens.
+    </p>
+    <div class="image-row sketches">
+      <img src="images/sketch-screens.jpg" alt="Paper sketches of the seed, sapling info and dashboard screens">
+      <img src="images/sketch-heart.jpg" alt="Sketch of the heart-rate standard and alert states">
+      <img src="images/sketch-flow.jpg" alt="Grid-paper sketches of the app flow">
+    </div>
+    <div class="image-row lofi">
+      <div class="phone"><img src="images/lofi-welcome.jpg" alt="Low-fidelity welcome screen"></div>
+      <div class="phone"><img src="images/lofi-home.jpg" alt="Low-fidelity home screen with mood check-in and tasks"></div>
+      <div class="phone"><img src="images/lofi-timer.jpg" alt="Low-fidelity study timer screen"></div>
+    </div>
+  </section>
+
+  <!-- ===== 5. DETAILS: SAPLING ===== -->
+  <section class="snap">
+    <div class="feature">
+      <div class="feature-text">
+            <h2>Project Details</h2>
+        <h3 class="segment">Choose Your Sapling</h3>
+        <p class="overview">
+          After signing up, users choose a sapling to match their goals: a common house plant for
+          simple, low-stress goals, a seasonal plant for more of a challenge with dynamic growth,
+          or an "out of this planet" plant for users who need strong motivation and push. It's the
+          start of Paceful's gamified growth system.
+        </p>
+      </div>
+      <div class="phone">
+        <video id="sapling-video" autoplay muted loop playsinline>
+          <source src="videos/sapling.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. DETAILS: TASKS + TIMER ===== -->
+  <section class="snap">
+    <div class="feature">
+      <div class="feature-text">
+        <h3 class="segment">Task Manager + Smart Study Timer</h3>
+        <p class="overview">
+          Students add tasks with a category, due date and priority, then see what's due on their
+          dashboard. When it's time to work, they begin a task and start a Pomodoro-style Lock-In
+          session with customizable session lengths and motivational messages.
+        </p>
+      </div>
+      <div class="phone-pair">
+        <div class="phone">
+          <video id="tasks-video" autoplay muted loop playsinline>
+            <source src="videos/tasks.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone">
+          <video id="lockin-video" autoplay muted loop playsinline>
+            <source src="videos/lock-in.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7. DETAILS: CHECK-IN ===== -->
+  <section class="snap">
+    <div class="feature">
+      <div class="feature-text">
+        <h3 class="segment">Emotional Check-In + Journaling</h3>
+        <p class="overview">
+          A daily reflection prompt asks users how they're feeling and lets them write their own
+          entry. Entries build a journal mood log they can browse by month and open one by one,
+          strengthening emotional literacy over time.
+        </p>
+      </div>
+      <div class="phone">
+        <video autoplay muted loop playsinline>
+          <source src="videos/journal.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. DETAILS: BRAIN BREAKS ===== -->
+  <section class="snap">
+    <div class="feature">
+      <div class="feature-text">
+        <h3 class="segment">Personalized Activity + Brain Breaks</h3>
+        <p class="overview">
+          Users tell Paceful a bit about themselves and choose the activities that help them
+          recharge, like talking to someone, journaling, cleaning their space, going outside or
+          meditating. Paceful then offers user-specific suggestions for stretching, breathing and
+          micro-breaks for mental balance.
+        </p>
+      </div>
+      <div class="phone-pair">
+        <div class="phone">
+          <video autoplay muted loop playsinline poster="images/activity-poster.jpg">
+            <source src="videos/activity.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone">
+          <video autoplay muted loop playsinline poster="images/break-poster.jpg">
+            <source src="videos/break.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9. DETAILS: HEART RATE ===== -->
+  <section class="snap">
+    <div class="feature">
+      <div class="feature-text">
+        <h3 class="segment">Stress Measurement / Heart Rate Tracker</h3>
+        <p class="overview">
+          Using photoplethysmography (PPG), users place a finger over the camera to measure their
+          heart rate. Paceful then turns heart-rate variability into Today's Focus Score, showing
+          how focused or stressed they are alongside their heart-rate variability and heart rate.
+        </p>
+      </div>
+      <div class="phone">
+        <video autoplay muted loop playsinline>
+          <source src="videos/heart-rate.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+
+    <a href="#" class="scroll-hint scroll-up" aria-label="Back to top">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+    </a>
+  </section>
+
+  <script src="paceful.js"></script>
+</body>
+</html>
