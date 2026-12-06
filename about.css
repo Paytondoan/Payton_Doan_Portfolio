@@ -1,0 +1,296 @@
+/* =========================================
+   ABOUT PAGE
+   (own file so it works even if Works.css has a typo)
+   ========================================= */
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 7rem 2rem 6rem;   /* top space so the nav doesn't cover the heading */
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #1a1a1a;
+}
+
+/* ----- intro ----- */
+.about-hi {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+}
+
+.about-title {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.about-title .highlight {
+  color: #2a1290;
+  background-color: #e4e0f2;
+  padding: 0 0.1em;
+  -webkit-box-decoration-break: clone;
+          box-decoration-break: clone;
+}
+
+.about-bio {
+  max-width: 680px;
+  margin: 1.5rem 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #555;
+}
+
+.about-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.3rem;
+  font-weight: 600;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-pill:hover {
+  text-decoration: none;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 100, 196, 0.35);
+}
+
+.btn-solid,
+.btn-solid:hover {
+  color: #fff;
+  background: #2a1290;
+}
+
+.btn-outline,
+.btn-outline:hover {
+  color: #1a1a1a;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+}
+
+/* ----- shared bits ----- */
+.about-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+}
+
+.about-item-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.about-cap {
+  margin: 0.25rem 0 0;
+  color: #888;
+  line-height: 1.45;
+}
+
+/* ----- quick facts (same look as the info cards) ----- */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 3rem 0 1rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+}
+
+.about-item {
+  padding: 1.5rem;
+}
+
+.about-item + .about-item {
+  border-left: 1px solid #e5e5e5;
+}
+
+/* ----- sections ----- */
+.about-section {
+  margin-top: 3.5rem;
+}
+
+.about-heading {
+  margin: 0 0 1.25rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+/* ----- skills ----- */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.skill-group {
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2a1290;
+  background: #e4e0f2;
+  border-radius: 999px;
+}
+
+/* ----- experience ----- */
+.xp-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.xp-card {
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+}
+
+.xp-card:hover {
+  transform: perspective(1000px) rotateY(-4deg) rotateX(3deg) scale(1.01);
+  box-shadow: -20px 30px 80px rgba(255, 100, 196, 0.35);
+}
+
+.xp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.xp-date {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #888;
+}
+
+.xp-org {
+  margin: 0.2rem 0 0.75rem;
+  font-weight: 500;
+  color: #2a1290;
+}
+
+.xp-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.inline-link {
+  color: #2a1290;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.inline-link:hover {
+  color: #2a1290;
+}
+
+/* ----- intro with photo ----- */
+.about-intro {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.about-intro-text {
+  flex: 1;
+}
+
+.about-photo {
+  width: min(300px, 32vw);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 24px;
+  border: 6px solid #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+}
+
+.about-photo:hover {
+  transform: perspective(1000px) rotateY(-12deg) rotateX(6deg) scale(1.03);
+  box-shadow: -20px 30px 80px rgba(255, 100, 196, 0.35);
+}
+
+/* ----- outside of design card ----- */
+.interests-card .about-bio {
+  margin: 0 0 1rem;
+}
+
+.chip i {
+  margin-right: 0.35rem;
+}
+
+.chip-feature {
+  color: #fff;
+  background: #2a1290;
+}
+
+/* ----- phones ----- */
+@media (max-width: 700px) {
+  .about-page {
+    padding-top: 6rem;
+  }
+
+  .about-intro {
+    flex-direction: column-reverse;   /* photo on top, text below */
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .about-photo {
+    width: 70%;
+    max-width: 280px;
+  }
+
+  .about-grid,
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .about-item + .about-item {
+    border-left: none;
+    border-top: 1px solid #e5e5e5;
+  }
+}
