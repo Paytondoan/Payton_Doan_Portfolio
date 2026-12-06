@@ -139,7 +139,7 @@ body.has-custom-cursor * {
   right: 0;
   width: max-content;
   margin: 0 auto;            /* centers it */
-  color: var(--muted);
+    color: #555;
 }
 
 .scroll-hint.scroll-up {
