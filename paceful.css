@@ -158,13 +158,6 @@ body.has-custom-cursor * {
   padding: 0 2rem;
 }
 
-.highlight {
-  color: var(--purple);
-  background-color: var(--purple-bg);
-  padding: 0 0.1em;
-  -webkit-box-decoration-break: clone;
-          box-decoration-break: clone;
-}
 
 h2 {
   font-size: 1.5rem;
